@@ -5,7 +5,7 @@
 **Telegram Premium features, without Premium.**
 
 [![Telegram](https://img.shields.io/badge/Open_in_Telegram-@Uicpostbot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Uicpostbot)
-[![Website](https://img.shields.io/badge/Showcase-Page-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mmdva080.github.io/projects/premium-post-bot/)
+[![Website](https://img.shields.io/badge/Showcase-Page-7C5CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://informalel.github.io/projects/premium-post-bot/)
 
 </div>
 
@@ -30,4 +30,4 @@ This is a **commercial, closed-source** project. The source code is not publishe
 All rights reserved &copy; Mmd.
 
 ---
-<div align="center">Made by <a href="https://github.com/Mmdva080">Mmd</a></div>
+<div align="center">Made by <a href="https://github.com/informalel">Mmd</a></div>
